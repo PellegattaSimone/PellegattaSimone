@@ -56,23 +56,8 @@ jobs:
           plugin_habits_facts: yes
           plugin_habits_charts: yes
 
-          plugin_achievements: yes
-          plugin_achievements_threshold: C
-          plugin_achievements_display: compact
-          plugin_achievements_secrets: yes
-
           plugin_topics: yes
           plugin_topics_mode: mastered
           plugin_topics_limit: 15
 
-          plugin_people: yes
-          plugin_people_types: followers, following
-          plugin_people_limit: 24
-          plugin_people_size: 28
-
-          plugin_stars: yes
-          plugin_stars_limit: 4
-
           plugin_gists: yes
-
-          plugin_lines: yes
