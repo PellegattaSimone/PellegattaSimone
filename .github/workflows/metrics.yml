@@ -49,9 +49,3 @@ jobs:
           plugin_languages_colors: github
           plugin_languages_analysis_timeout: 15
           plugin_languages_analysis_timeout_repositories: 7.5
-
-          plugin_activity: yes
-          plugin_activity_limit: 6
-          plugin_activity_days: 14
-          plugin_activity_visibility: public
-          plugin_activity_filter: push, pr, issue, release, review
