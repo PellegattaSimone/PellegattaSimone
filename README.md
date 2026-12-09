@@ -7,7 +7,7 @@ Politecnico di Milano · Aalto University
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Simone%20Pellegatta-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/simonepellegatta)
 [![Email](https://img.shields.io/badge/Email-pellegattasimone%40outlook.com-D14836?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:pellegattasimone@outlook.com)
-[![Location](https://img.shields.io/badge/Location-Milan%2C%20Italy-6E7781?style=for-the-badge&logo=googlemaps&logoColor=white)](#)
+[![Location](https://img.shields.io/badge/Location-Milan%2C%20Italy-6E7781?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Milan%2C%20Italy)
 [![GitHub](https://img.shields.io/badge/GitHub-PellegattaSimone-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PellegattaSimone)
 
 </div>

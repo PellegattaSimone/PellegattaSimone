@@ -22,8 +22,8 @@ jobs:
       - name: Generate GitHub metrics
         uses: lowlighter/metrics@latest
         with:
-          # Optional: add a PAT with `repo` and `read:user` scopes as METRICS_TOKEN
-          # to include private contributions and private repository languages.
+          # METRICS_TOKEN is a classic PAT with `repo`, `gist` and `read:user` scopes.
+          # It unlocks private contributions, private repository languages and the gists plugin.
           token: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           committer_token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -49,12 +49,6 @@ jobs:
           plugin_languages_colors: github
           plugin_languages_analysis_timeout: 15
           plugin_languages_analysis_timeout_repositories: 7.5
-
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 14
-          plugin_habits_facts: yes
-          plugin_habits_charts: yes
 
           plugin_topics: yes
           plugin_topics_mode: mastered
