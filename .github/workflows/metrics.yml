@@ -73,4 +73,6 @@ jobs:
           plugin_stars: yes
           plugin_stars_limit: 4
 
+          plugin_gists: yes
+
           plugin_lines: yes
